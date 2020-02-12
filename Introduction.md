@@ -1,11 +1,11 @@
 **Directories**
-* [Brief Summary of Specifications](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Brief-Summary-of-Specifications)
-* [1. Introduction](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Introduction)
-* [2. Overall Description](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Overall-Description)
-* [3. Specific Requirements](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Specific-Requirements)
-* [Wire Frame](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/Wire-Frame)
-* [UML Use-Case Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Use-Case-Diagram)
-* [UML Class Diagram](https://github.com/CSCI-150-Team-3/MultiplayerGalaga/wiki/UML-Class-Diagram)
+* [Brief Summary of Specifications](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/Brief-Summary-of-Specifications)
+* [1. Introduction](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/Introduction)
+* [2. Overall Description](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/Overall-Description)
+* [3. Specific Requirements](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/Specific-Requirements)
+* [Wire Frame](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/Wire-Frame)
+* [UML Use-Case Diagram](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/UML-Use-Case-Diagram)
+* [UML Class Diagram](https://github.com/JoshuaFrancisco/MultiplayerGalaga/wiki/UML-Class-Diagram)
 <hr />
 
 # 1. Introduction
